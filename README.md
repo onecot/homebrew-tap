@@ -1,11 +1,26 @@
-# Homebrew Tap for onecot
+# onecot/homebrew-tap
+
+Personal [Homebrew](https://brew.sh) tap for macOS apps and CLI tools by [@onecot](https://github.com/onecot).
 
 ## Usage
 
+Tap once:
+
 ```sh
-brew install --cask --no-quarantine onecot/tap/uribridge
+brew tap onecot/tap
 ```
 
-## Available Casks
+Or install any package directly with `onecot/tap/<name>`.
 
-- **uribridge** — [URIBridge](https://github.com/onecot/uribridge), a zero-idle-RAM native Swift URL router for macOS.
+## Casks (macOS Apps)
+
+| Cask | Description | Install |
+|---|---|---|
+| [**uribridge**](https://github.com/onecot/uribridge) | Zero-idle-RAM native Swift URL router for macOS | `brew install --cask --no-quarantine onecot/tap/uribridge` |
+
+## Updating & Uninstalling
+
+```sh
+brew upgrade --cask onecot/tap/<name>
+brew uninstall --cask onecot/tap/<name>
+```
