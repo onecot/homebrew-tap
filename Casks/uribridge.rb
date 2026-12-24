@@ -7,7 +7,7 @@ cask "uribridge" do
   desc "Zero-idle-RAM native Swift URL router for macOS"
   homepage "https://github.com/onecot/uribridge"
 
-  depends_on macos: ">= :ventura"
+  depends_on macos: :ventura
 
   app "URIBridge.app"
   binary "#{appdir}/URIBridge.app/Contents/MacOS/URIBridge", target: "uribridge"
