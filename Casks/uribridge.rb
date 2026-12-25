@@ -1,6 +1,6 @@
 cask "uribridge" do
-  version "1.0.1"
-  sha256 "677b2ff3d6d0bc480aced48f7243dfa0d95996544215818eb793adbbcb5f6ebb"
+  version "1.0.2"
+  sha256 "c9c8d1a48cb96d247553ded8133bd7dbe032b00b808e6a347316b83d3e3827fa"
 
   url "https://github.com/onecot/uribridge/releases/download/v#{version}/URIBridge-#{version}-macos-universal.zip"
   name "URIBridge"
